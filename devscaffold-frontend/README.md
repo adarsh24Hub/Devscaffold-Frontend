@@ -1,0 +1,24 @@
+src/
+  App.jsx
+  main.jsx
+  router/
+    AppRouter.jsx
+    ProtectedRoute.jsx
+  context/
+    AuthContext.jsx
+    ThemeContext.jsx
+  components/
+    Navbar.jsx
+    Sidebar.jsx
+    Button.jsx
+    Input.jsx
+    Card.jsx
+  pages/
+    Home.jsx
+    Dashboard.jsx
+    ConfigPage.jsx
+    StatusPage.jsx
+    OutputPage.jsx
+    Settings.jsx
+  utils/
+    api.js
